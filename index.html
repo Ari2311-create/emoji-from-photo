@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фото в Эмодзи</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📸 Фото в Эмодзи</h1>
+            <p class="subtitle">Превратите ваше фото в стилизованное эмодзи</p>
+        </header>
+
+        <div class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-content">
+                    <div class="upload-icon">📁</div>
+                    <p>Перетащите фото сюда или</p>
+                    <button class="btn btn-primary" id="selectBtn">Выбрать фото</button>
+                    <input type="file" id="fileInput" accept="image/*" hidden>
+                </div>
+            </div>
+        </div>
+
+        <div class="preview-section" id="previewSection" style="display: none;">
+            <div class="preview-container">
+                <div class="preview-box">
+                    <h3>Исходное фото</h3>
+                    <div class="image-wrapper">
+                        <img id="originalImage" alt="Исходное фото">
+                    </div>
+                </div>
+                <div class="preview-box">
+                    <h3>Результат</h3>
+                    <div class="emoji-wrapper">
+                        <div id="emojiResult" class="emoji-display"></div>
+                        <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                            <div class="spinner"></div>
+                            <p>Анализ изображения...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="btn btn-generate" id="generateBtn">Сгенерировать эмодзи</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
